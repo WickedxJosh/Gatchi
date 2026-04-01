@@ -1,0 +1,22 @@
+{
+  "name": "claude-code-tamagotchi",
+  "version": "1.0.0",
+  "description": "A virtual tamagotchi pet for your Claude Code status line",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "claude-code-tamagotchi": "dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/index.js --target node",
+    "dev": "bun src/index.ts",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": ["claude-code", "tamagotchi", "virtual-pet", "statusline", "cli"],
+  "license": "MIT",
+  "files": ["dist"],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
